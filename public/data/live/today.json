@@ -1,8 +1,8 @@
 {
-  "date": "2026-11-28",
-  "n_posts": 141,
-  "n_posts_raw": 141,
-  "day_error": 0.7412019968032837,
+  "date": "2026-11-29",
+  "n_posts": 125,
+  "n_posts_raw": 125,
+  "day_error": 0.7224130630493164,
   "training_error": 0.6497399806976318,
   "factor": 1.05,
   "effective_baseline": 0.6822269797325134,
@@ -13,61 +13,61 @@
     {
       "idx": 10,
       "label": "informal",
-      "mean_activation": 0.10726609826087952,
-      "n_active": 47
-    },
-    {
-      "idx": 49,
-      "label": "pricing and free vs paid comparisons",
-      "mean_activation": 0.03384222462773323,
-      "n_active": 15
-    },
-    {
-      "idx": 44,
-      "label": "organizing or searching chat histories",
-      "mean_activation": 0.028858225792646408,
-      "n_active": 16
+      "mean_activation": 0.09294413775205612,
+      "n_active": 29
     },
     {
       "idx": 97,
       "label": "the exact token 'AI' in uppercase letters",
-      "mean_activation": 0.028824126347899437,
-      "n_active": 12
-    },
-    {
-      "idx": 33,
-      "label": "error messages and technical problems",
-      "mean_activation": 0.027815042063593864,
-      "n_active": 14
+      "mean_activation": 0.045384492725133896,
+      "n_active": 17
     },
     {
       "idx": 38,
       "label": "tool usage questions",
-      "mean_activation": 0.025736533105373383,
-      "n_active": 13
+      "mean_activation": 0.04143371805548668,
+      "n_active": 17
     },
     {
-      "idx": 86,
-      "label": "Feature 86",
-      "mean_activation": 0.02196573279798031,
-      "n_active": 9
+      "idx": 33,
+      "label": "error messages and technical problems",
+      "mean_activation": 0.04111915081739426,
+      "n_active": 16
     },
     {
-      "idx": 92,
-      "label": "ChatGPT failing to process inputs",
-      "mean_activation": 0.02005777508020401,
-      "n_active": 13
+      "idx": 44,
+      "label": "organizing or searching chat histories",
+      "mean_activation": 0.03630119562149048,
+      "n_active": 15
     },
     {
-      "idx": 71,
-      "label": "OpenAI explicitly by name",
-      "mean_activation": 0.019962575286626816,
-      "n_active": 10
+      "idx": 60,
+      "label": "image generation or images generated",
+      "mean_activation": 0.03570052608847618,
+      "n_active": 14
     },
     {
       "idx": 124,
       "label": "message limits or caps",
-      "mean_activation": 0.019541671499609947,
+      "mean_activation": 0.028393642976880074,
+      "n_active": 11
+    },
+    {
+      "idx": 49,
+      "label": "pricing and free vs paid comparisons",
+      "mean_activation": 0.024158868938684464,
+      "n_active": 11
+    },
+    {
+      "idx": 86,
+      "label": "Feature 86",
+      "mean_activation": 0.02188139408826828,
+      "n_active": 10
+    },
+    {
+      "idx": 45,
+      "label": "cross-chat data leaks",
+      "mean_activation": 0.018916314467787743,
       "n_active": 10
     }
   ]
