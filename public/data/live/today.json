@@ -1,8 +1,8 @@
 {
-  "date": "2026-11-29",
-  "n_posts": 125,
-  "n_posts_raw": 125,
-  "day_error": 0.7224130630493164,
+  "date": "2026-11-30",
+  "n_posts": 110,
+  "n_posts_raw": 110,
+  "day_error": 0.728025496006012,
   "training_error": 0.6497399806976318,
   "factor": 1.05,
   "effective_baseline": 0.6822269797325134,
@@ -13,62 +13,62 @@
     {
       "idx": 10,
       "label": "informal",
-      "mean_activation": 0.09294413775205612,
-      "n_active": 29
-    },
-    {
-      "idx": 97,
-      "label": "the exact token 'AI' in uppercase letters",
-      "mean_activation": 0.045384492725133896,
-      "n_active": 17
-    },
-    {
-      "idx": 38,
-      "label": "tool usage questions",
-      "mean_activation": 0.04143371805548668,
-      "n_active": 17
-    },
-    {
-      "idx": 33,
-      "label": "error messages and technical problems",
-      "mean_activation": 0.04111915081739426,
-      "n_active": 16
-    },
-    {
-      "idx": 44,
-      "label": "organizing or searching chat histories",
-      "mean_activation": 0.03630119562149048,
-      "n_active": 15
-    },
-    {
-      "idx": 60,
-      "label": "image generation or images generated",
-      "mean_activation": 0.03570052608847618,
-      "n_active": 14
-    },
-    {
-      "idx": 124,
-      "label": "message limits or caps",
-      "mean_activation": 0.028393642976880074,
-      "n_active": 11
+      "mean_activation": 0.07534702122211456,
+      "n_active": 23
     },
     {
       "idx": 49,
       "label": "pricing and free vs paid comparisons",
-      "mean_activation": 0.024158868938684464,
+      "mean_activation": 0.037310343235731125,
+      "n_active": 14
+    },
+    {
+      "idx": 38,
+      "label": "tool usage questions",
+      "mean_activation": 0.03233877569437027,
+      "n_active": 12
+    },
+    {
+      "idx": 97,
+      "label": "the exact token 'AI' in uppercase letters",
+      "mean_activation": 0.03185972571372986,
       "n_active": 11
+    },
+    {
+      "idx": 44,
+      "label": "organizing or searching chat histories",
+      "mean_activation": 0.029188018292188644,
+      "n_active": 13
+    },
+    {
+      "idx": 124,
+      "label": "message limits or caps",
+      "mean_activation": 0.026163659989833832,
+      "n_active": 9
+    },
+    {
+      "idx": 8,
+      "label": "lost, deleted, or missing conversations",
+      "mean_activation": 0.026051735505461693,
+      "n_active": 11
+    },
+    {
+      "idx": 33,
+      "label": "error messages and technical problems",
+      "mean_activation": 0.025015754625201225,
+      "n_active": 8
+    },
+    {
+      "idx": 88,
+      "label": "user-built projects (sharing or feedback)",
+      "mean_activation": 0.0232381708920002,
+      "n_active": 10
     },
     {
       "idx": 86,
       "label": "Feature 86",
-      "mean_activation": 0.02188139408826828,
-      "n_active": 10
-    },
-    {
-      "idx": 45,
-      "label": "cross-chat data leaks",
-      "mean_activation": 0.018916314467787743,
-      "n_active": 10
+      "mean_activation": 0.021094560623168945,
+      "n_active": 6
     }
   ]
 }
