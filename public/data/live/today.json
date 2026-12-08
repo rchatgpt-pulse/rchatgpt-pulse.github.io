@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-07",
-  "n_posts": 164,
-  "n_posts_raw": 164,
-  "day_error": 0.7178095579147339,
+  "date": "2026-12-08",
+  "n_posts": 149,
+  "n_posts_raw": 149,
+  "day_error": 0.7180978059768677,
   "training_error": 0.6497399806976318,
   "factor": 1.05,
   "effective_baseline": 0.6822269797325134,
@@ -13,62 +13,62 @@
     {
       "idx": 10,
       "label": "informal",
-      "mean_activation": 0.0682864561676979,
-      "n_active": 32
+      "mean_activation": 0.08188820630311966,
+      "n_active": 34
     },
     {
-      "idx": 49,
-      "label": "pricing and free vs paid comparisons",
-      "mean_activation": 0.0493561215698719,
-      "n_active": 26
-    },
-    {
-      "idx": 38,
-      "label": "tool usage questions",
-      "mean_activation": 0.03679608181118965,
+      "idx": 115,
+      "label": "Mentions or discusses mobile apps specifically ...",
+      "mean_activation": 0.041245367377996445,
       "n_active": 22
     },
     {
-      "idx": 44,
-      "label": "organizing or searching chat histories",
-      "mean_activation": 0.03241424262523651,
+      "idx": 97,
+      "label": "the exact token 'AI' in uppercase letters",
+      "mean_activation": 0.03868580982089043,
       "n_active": 20
     },
     {
       "idx": 33,
       "label": "error messages and technical problems",
-      "mean_activation": 0.028376556932926178,
-      "n_active": 17
+      "mean_activation": 0.0340719036757946,
+      "n_active": 19
     },
     {
-      "idx": 97,
-      "label": "the exact token 'AI' in uppercase letters",
-      "mean_activation": 0.026195639744400978,
-      "n_active": 13
+      "idx": 44,
+      "label": "organizing or searching chat histories",
+      "mean_activation": 0.03250023350119591,
+      "n_active": 16
+    },
+    {
+      "idx": 8,
+      "label": "lost, deleted, or missing conversations",
+      "mean_activation": 0.029693523421883583,
+      "n_active": 16
     },
     {
       "idx": 86,
       "label": "Feature 86",
-      "mean_activation": 0.023725513368844986,
-      "n_active": 12
+      "mean_activation": 0.028523337095975876,
+      "n_active": 13
     },
     {
-      "idx": 124,
-      "label": "message limits or caps",
-      "mean_activation": 0.02352268248796463,
+      "idx": 60,
+      "label": "image generation or images generated",
+      "mean_activation": 0.026254842057824135,
+      "n_active": 11
+    },
+    {
+      "idx": 49,
+      "label": "pricing and free vs paid comparisons",
+      "mean_activation": 0.025586960837244987,
       "n_active": 14
     },
     {
-      "idx": 18,
-      "label": "Feature 18",
-      "mean_activation": 0.022662894800305367,
-      "n_active": 15
-    },
-    {
-      "idx": 71,
-      "label": "OpenAI explicitly by name",
-      "mean_activation": 0.02243216522037983,
-      "n_active": 13
+      "idx": 38,
+      "label": "tool usage questions",
+      "mean_activation": 0.024542367085814476,
+      "n_active": 14
     }
   ]
 }
