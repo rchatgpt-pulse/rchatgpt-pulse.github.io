@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-08",
-  "n_posts": 149,
-  "n_posts_raw": 149,
-  "day_error": 0.7180978059768677,
+  "date": "2026-12-09",
+  "n_posts": 121,
+  "n_posts_raw": 121,
+  "day_error": 0.7285940051078796,
   "training_error": 0.6497399806976318,
   "factor": 1.05,
   "effective_baseline": 0.6822269797325134,
@@ -13,62 +13,62 @@
     {
       "idx": 10,
       "label": "informal",
-      "mean_activation": 0.08188820630311966,
-      "n_active": 34
-    },
-    {
-      "idx": 115,
-      "label": "Mentions or discusses mobile apps specifically ...",
-      "mean_activation": 0.041245367377996445,
-      "n_active": 22
-    },
-    {
-      "idx": 97,
-      "label": "the exact token 'AI' in uppercase letters",
-      "mean_activation": 0.03868580982089043,
-      "n_active": 20
-    },
-    {
-      "idx": 33,
-      "label": "error messages and technical problems",
-      "mean_activation": 0.0340719036757946,
-      "n_active": 19
-    },
-    {
-      "idx": 44,
-      "label": "organizing or searching chat histories",
-      "mean_activation": 0.03250023350119591,
-      "n_active": 16
-    },
-    {
-      "idx": 8,
-      "label": "lost, deleted, or missing conversations",
-      "mean_activation": 0.029693523421883583,
-      "n_active": 16
-    },
-    {
-      "idx": 86,
-      "label": "Feature 86",
-      "mean_activation": 0.028523337095975876,
-      "n_active": 13
-    },
-    {
-      "idx": 60,
-      "label": "image generation or images generated",
-      "mean_activation": 0.026254842057824135,
-      "n_active": 11
+      "mean_activation": 0.054724857211112976,
+      "n_active": 18
     },
     {
       "idx": 49,
       "label": "pricing and free vs paid comparisons",
-      "mean_activation": 0.025586960837244987,
-      "n_active": 14
+      "mean_activation": 0.048673294484615326,
+      "n_active": 18
+    },
+    {
+      "idx": 33,
+      "label": "error messages and technical problems",
+      "mean_activation": 0.045299820601940155,
+      "n_active": 19
     },
     {
       "idx": 38,
       "label": "tool usage questions",
-      "mean_activation": 0.024542367085814476,
-      "n_active": 14
+      "mean_activation": 0.04034819081425667,
+      "n_active": 18
+    },
+    {
+      "idx": 124,
+      "label": "message limits or caps",
+      "mean_activation": 0.030338158831000328,
+      "n_active": 11
+    },
+    {
+      "idx": 44,
+      "label": "organizing or searching chat histories",
+      "mean_activation": 0.02940100058913231,
+      "n_active": 16
+    },
+    {
+      "idx": 1,
+      "label": "browser issues or browser extensions",
+      "mean_activation": 0.02654140256345272,
+      "n_active": 11
+    },
+    {
+      "idx": 18,
+      "label": "Feature 18",
+      "mean_activation": 0.023884957656264305,
+      "n_active": 11
+    },
+    {
+      "idx": 8,
+      "label": "lost, deleted, or missing conversations",
+      "mean_activation": 0.022495588287711143,
+      "n_active": 10
+    },
+    {
+      "idx": 110,
+      "label": "Feature 110",
+      "mean_activation": 0.022167278453707695,
+      "n_active": 12
     }
   ]
 }
