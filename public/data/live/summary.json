@@ -1,7 +1,7 @@
 {
-  "latest_date": "2026-12-11",
+  "latest_date": "2026-12-12",
   "first_observed_date": "2026-05-03",
-  "n_observations": 220,
+  "n_observations": 221,
   "training_error": 0.6497399806976318,
   "factor": 1.05,
   "alpha": 0.1,
