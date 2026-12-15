@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-14",
-  "n_posts": 216,
-  "n_posts_raw": 216,
-  "day_error": 0.7403086423873901,
+  "date": "2026-12-15",
+  "n_posts": 188,
+  "n_posts_raw": 188,
+  "day_error": 0.7459089159965515,
   "training_error": 0.6497399806976318,
   "factor": 1.05,
   "effective_baseline": 0.6822269797325134,
@@ -13,62 +13,62 @@
     {
       "idx": 10,
       "label": "informal",
-      "mean_activation": 0.07471022754907608,
-      "n_active": 48
+      "mean_activation": 0.0813063532114029,
+      "n_active": 46
+    },
+    {
+      "idx": 33,
+      "label": "error messages and technical problems",
+      "mean_activation": 0.04649309813976288,
+      "n_active": 25
+    },
+    {
+      "idx": 124,
+      "label": "message limits or caps",
+      "mean_activation": 0.040165048092603683,
+      "n_active": 26
     },
     {
       "idx": 38,
       "label": "tool usage questions",
-      "mean_activation": 0.0386238656938076,
-      "n_active": 33
-    },
-    {
-      "idx": 97,
-      "label": "the exact token 'AI' in uppercase letters",
-      "mean_activation": 0.03678633272647858,
+      "mean_activation": 0.03944137692451477,
       "n_active": 28
-    },
-    {
-      "idx": 113,
-      "label": "video creation",
-      "mean_activation": 0.036383144557476044,
-      "n_active": 25
-    },
-    {
-      "idx": 123,
-      "label": "D&D and role-playing games",
-      "mean_activation": 0.027534814551472664,
-      "n_active": 20
     },
     {
       "idx": 49,
       "label": "pricing and free vs paid comparisons",
-      "mean_activation": 0.026899317279458046,
-      "n_active": 19
+      "mean_activation": 0.03602324053645134,
+      "n_active": 23
     },
     {
-      "idx": 31,
-      "label": "scientific theories or hypotheses involving adv...",
-      "mean_activation": 0.02654198370873928,
+      "idx": 8,
+      "label": "lost, deleted, or missing conversations",
+      "mean_activation": 0.028974393382668495,
       "n_active": 22
     },
     {
-      "idx": 59,
-      "label": "Contains first-person statements about creating...",
-      "mean_activation": 0.025561891496181488,
-      "n_active": 22
+      "idx": 123,
+      "label": "D&D and role-playing games",
+      "mean_activation": 0.02876286394894123,
+      "n_active": 17
     },
     {
-      "idx": 114,
-      "label": "GPT-4 or GPT4 (including variants like GPT-4o",
-      "mean_activation": 0.02360725589096546,
-      "n_active": 20
-    },
-    {
-      "idx": 23,
-      "label": "drawings",
-      "mean_activation": 0.022525759413838387,
+      "idx": 44,
+      "label": "organizing or searching chat histories",
+      "mean_activation": 0.027730224654078484,
       "n_active": 18
+    },
+    {
+      "idx": 97,
+      "label": "the exact token 'AI' in uppercase letters",
+      "mean_activation": 0.026984672993421555,
+      "n_active": 21
+    },
+    {
+      "idx": 113,
+      "label": "video creation",
+      "mean_activation": 0.026564374566078186,
+      "n_active": 16
     }
   ]
 }
