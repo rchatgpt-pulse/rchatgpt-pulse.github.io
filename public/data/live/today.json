@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-22",
-  "n_posts": 281,
-  "n_posts_raw": 281,
-  "day_error": 0.7515410780906677,
+  "date": "2026-12-23",
+  "n_posts": 202,
+  "n_posts_raw": 202,
+  "day_error": 0.7410649657249451,
   "training_error": 0.6497399806976318,
   "factor": 1.05,
   "effective_baseline": 0.6822269797325134,
@@ -13,61 +13,61 @@
     {
       "idx": 10,
       "label": "informal",
-      "mean_activation": 0.09257011860609055,
-      "n_active": 72
+      "mean_activation": 0.05818919092416763,
+      "n_active": 34
     },
     {
       "idx": 49,
       "label": "pricing and free vs paid comparisons",
-      "mean_activation": 0.0517839714884758,
-      "n_active": 47
-    },
-    {
-      "idx": 38,
-      "label": "tool usage questions",
-      "mean_activation": 0.04129845276474953,
-      "n_active": 44
+      "mean_activation": 0.050621721893548965,
+      "n_active": 35
     },
     {
       "idx": 124,
       "label": "message limits or caps",
-      "mean_activation": 0.03671570122241974,
-      "n_active": 38
+      "mean_activation": 0.04845703765749931,
+      "n_active": 35
     },
     {
-      "idx": 18,
-      "label": "Feature 18",
-      "mean_activation": 0.03496077284216881,
-      "n_active": 36
-    },
-    {
-      "idx": 97,
-      "label": "the exact token 'AI' in uppercase letters",
-      "mean_activation": 0.03273193538188934,
-      "n_active": 32
-    },
-    {
-      "idx": 71,
-      "label": "OpenAI explicitly by name",
-      "mean_activation": 0.0309547521173954,
-      "n_active": 28
-    },
-    {
-      "idx": 122,
-      "label": "Feature 122",
-      "mean_activation": 0.028805790469050407,
-      "n_active": 28
+      "idx": 38,
+      "label": "tool usage questions",
+      "mean_activation": 0.0466286726295948,
+      "n_active": 35
     },
     {
       "idx": 127,
       "label": "jailbreaking via DAN or personas",
-      "mean_activation": 0.02388157695531845,
-      "n_active": 28
+      "mean_activation": 0.03765098750591278,
+      "n_active": 26
     },
     {
-      "idx": 86,
-      "label": "Feature 86",
-      "mean_activation": 0.02357136458158493,
+      "idx": 71,
+      "label": "OpenAI explicitly by name",
+      "mean_activation": 0.0313531830906868,
+      "n_active": 24
+    },
+    {
+      "idx": 33,
+      "label": "error messages and technical problems",
+      "mean_activation": 0.028601622208952904,
+      "n_active": 21
+    },
+    {
+      "idx": 18,
+      "label": "Feature 18",
+      "mean_activation": 0.02693505957722664,
+      "n_active": 21
+    },
+    {
+      "idx": 99,
+      "label": "the phrase 'advanced voice mode'",
+      "mean_activation": 0.026884714141488075,
+      "n_active": 14
+    },
+    {
+      "idx": 122,
+      "label": "Feature 122",
+      "mean_activation": 0.02665030211210251,
       "n_active": 20
     }
   ]
