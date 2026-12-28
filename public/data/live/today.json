@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-27",
-  "n_posts": 226,
-  "n_posts_raw": 226,
-  "day_error": 0.7667757868766785,
+  "date": "2026-12-28",
+  "n_posts": 197,
+  "n_posts_raw": 197,
+  "day_error": 0.738739013671875,
   "training_error": 0.6497399806976318,
   "factor": 1.05,
   "effective_baseline": 0.6822269797325134,
@@ -13,62 +13,62 @@
     {
       "idx": 10,
       "label": "informal",
-      "mean_activation": 0.1121353730559349,
-      "n_active": 72
-    },
-    {
-      "idx": 124,
-      "label": "message limits or caps",
-      "mean_activation": 0.05353143438696861,
-      "n_active": 42
+      "mean_activation": 0.09621302783489227,
+      "n_active": 52
     },
     {
       "idx": 49,
       "label": "pricing and free vs paid comparisons",
-      "mean_activation": 0.05165114626288414,
-      "n_active": 41
+      "mean_activation": 0.05487259849905968,
+      "n_active": 37
     },
     {
-      "idx": 97,
-      "label": "the exact token 'AI' in uppercase letters",
-      "mean_activation": 0.04292376711964607,
-      "n_active": 34
-    },
-    {
-      "idx": 33,
-      "label": "error messages and technical problems",
-      "mean_activation": 0.04243437200784683,
-      "n_active": 33
+      "idx": 124,
+      "label": "message limits or caps",
+      "mean_activation": 0.04058697447180748,
+      "n_active": 28
     },
     {
       "idx": 38,
       "label": "tool usage questions",
-      "mean_activation": 0.038492679595947266,
-      "n_active": 33
+      "mean_activation": 0.039011549204587936,
+      "n_active": 28
     },
     {
-      "idx": 18,
-      "label": "Feature 18",
-      "mean_activation": 0.025160741060972214,
-      "n_active": 22
+      "idx": 33,
+      "label": "error messages and technical problems",
+      "mean_activation": 0.038840241730213165,
+      "n_active": 25
     },
     {
-      "idx": 71,
-      "label": "OpenAI explicitly by name",
-      "mean_activation": 0.02362014725804329,
-      "n_active": 19
+      "idx": 110,
+      "label": "Feature 110",
+      "mean_activation": 0.027285931631922722,
+      "n_active": 21
     },
     {
       "idx": 86,
       "label": "Feature 86",
-      "mean_activation": 0.022546974942088127,
-      "n_active": 15
+      "mean_activation": 0.02667027898132801,
+      "n_active": 18
+    },
+    {
+      "idx": 97,
+      "label": "the exact token 'AI' in uppercase letters",
+      "mean_activation": 0.025927476584911346,
+      "n_active": 19
+    },
+    {
+      "idx": 71,
+      "label": "OpenAI explicitly by name",
+      "mean_activation": 0.022394100204110146,
+      "n_active": 16
     },
     {
       "idx": 44,
       "label": "organizing or searching chat histories",
-      "mean_activation": 0.020534804090857506,
-      "n_active": 17
+      "mean_activation": 0.02138601988554001,
+      "n_active": 16
     }
   ]
 }
