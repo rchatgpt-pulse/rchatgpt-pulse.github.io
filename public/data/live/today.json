@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-28",
-  "n_posts": 197,
-  "n_posts_raw": 197,
-  "day_error": 0.738739013671875,
+  "date": "2026-12-29",
+  "n_posts": 164,
+  "n_posts_raw": 164,
+  "day_error": 0.7483988404273987,
   "training_error": 0.6497399806976318,
   "factor": 1.05,
   "effective_baseline": 0.6822269797325134,
@@ -13,62 +13,62 @@
     {
       "idx": 10,
       "label": "informal",
-      "mean_activation": 0.09621302783489227,
-      "n_active": 52
-    },
-    {
-      "idx": 49,
-      "label": "pricing and free vs paid comparisons",
-      "mean_activation": 0.05487259849905968,
-      "n_active": 37
-    },
-    {
-      "idx": 124,
-      "label": "message limits or caps",
-      "mean_activation": 0.04058697447180748,
-      "n_active": 28
+      "mean_activation": 0.09418727457523346,
+      "n_active": 41
     },
     {
       "idx": 38,
       "label": "tool usage questions",
-      "mean_activation": 0.039011549204587936,
-      "n_active": 28
+      "mean_activation": 0.07303059101104736,
+      "n_active": 42
     },
     {
       "idx": 33,
       "label": "error messages and technical problems",
-      "mean_activation": 0.038840241730213165,
-      "n_active": 25
+      "mean_activation": 0.0483369417488575,
+      "n_active": 29
     },
     {
-      "idx": 110,
-      "label": "Feature 110",
-      "mean_activation": 0.027285931631922722,
-      "n_active": 21
-    },
-    {
-      "idx": 86,
-      "label": "Feature 86",
-      "mean_activation": 0.02667027898132801,
-      "n_active": 18
+      "idx": 124,
+      "label": "message limits or caps",
+      "mean_activation": 0.04736414551734924,
+      "n_active": 27
     },
     {
       "idx": 97,
       "label": "the exact token 'AI' in uppercase letters",
-      "mean_activation": 0.025927476584911346,
-      "n_active": 19
+      "mean_activation": 0.04548899829387665,
+      "n_active": 22
     },
     {
-      "idx": 71,
-      "label": "OpenAI explicitly by name",
-      "mean_activation": 0.022394100204110146,
+      "idx": 49,
+      "label": "pricing and free vs paid comparisons",
+      "mean_activation": 0.044833969324827194,
+      "n_active": 24
+    },
+    {
+      "idx": 86,
+      "label": "Feature 86",
+      "mean_activation": 0.029115069657564163,
       "n_active": 16
     },
     {
-      "idx": 44,
-      "label": "organizing or searching chat histories",
-      "mean_activation": 0.02138601988554001,
-      "n_active": 16
+      "idx": 82,
+      "label": "failing to follow user instructions",
+      "mean_activation": 0.02207527495920658,
+      "n_active": 15
+    },
+    {
+      "idx": 115,
+      "label": "Mentions or discusses mobile apps specifically ...",
+      "mean_activation": 0.02146696113049984,
+      "n_active": 13
+    },
+    {
+      "idx": 110,
+      "label": "Feature 110",
+      "mean_activation": 0.020268280059099197,
+      "n_active": 14
     }
   ]
 }
