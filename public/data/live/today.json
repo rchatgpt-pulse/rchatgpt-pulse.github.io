@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-31",
-  "n_posts": 214,
-  "n_posts_raw": 214,
-  "day_error": 0.7629185914993286,
+  "date": "2027-01-01",
+  "n_posts": 185,
+  "n_posts_raw": 185,
+  "day_error": 0.759742021560669,
   "training_error": 0.6497399806976318,
   "factor": 1.05,
   "effective_baseline": 0.6822269797325134,
@@ -13,62 +13,62 @@
     {
       "idx": 10,
       "label": "informal",
-      "mean_activation": 0.09671492874622345,
-      "n_active": 57
+      "mean_activation": 0.09705004096031189,
+      "n_active": 52
     },
     {
       "idx": 38,
       "label": "tool usage questions",
-      "mean_activation": 0.05977463349699974,
-      "n_active": 46
-    },
-    {
-      "idx": 124,
-      "label": "message limits or caps",
-      "mean_activation": 0.0430670864880085,
-      "n_active": 31
+      "mean_activation": 0.05100632831454277,
+      "n_active": 37
     },
     {
       "idx": 33,
       "label": "error messages and technical problems",
-      "mean_activation": 0.036402951925992966,
-      "n_active": 27
+      "mean_activation": 0.039741285145282745,
+      "n_active": 23
     },
     {
       "idx": 49,
       "label": "pricing and free vs paid comparisons",
-      "mean_activation": 0.035815611481666565,
-      "n_active": 26
+      "mean_activation": 0.03321177884936333,
+      "n_active": 22
+    },
+    {
+      "idx": 124,
+      "label": "message limits or caps",
+      "mean_activation": 0.03175291046500206,
+      "n_active": 21
     },
     {
       "idx": 97,
       "label": "the exact token 'AI' in uppercase letters",
-      "mean_activation": 0.03027905710041523,
-      "n_active": 26
-    },
-    {
-      "idx": 110,
-      "label": "Feature 110",
-      "mean_activation": 0.023809872567653656,
-      "n_active": 22
+      "mean_activation": 0.03100905753672123,
+      "n_active": 21
     },
     {
       "idx": 86,
       "label": "Feature 86",
-      "mean_activation": 0.02366788499057293,
+      "mean_activation": 0.024734489619731903,
+      "n_active": 13
+    },
+    {
+      "idx": 123,
+      "label": "D&D and role-playing games",
+      "mean_activation": 0.023486701771616936,
       "n_active": 16
     },
     {
-      "idx": 126,
-      "label": "privacy concerns (data leaks or exposure)",
-      "mean_activation": 0.02363867312669754,
+      "idx": 127,
+      "label": "jailbreaking via DAN or personas",
+      "mean_activation": 0.02290264517068863,
       "n_active": 17
     },
     {
-      "idx": 18,
-      "label": "Feature 18",
-      "mean_activation": 0.02084018662571907,
-      "n_active": 18
+      "idx": 115,
+      "label": "Mentions or discusses mobile apps specifically ...",
+      "mean_activation": 0.02065429836511612,
+      "n_active": 13
     }
   ]
 }
